@@ -4,7 +4,8 @@
 - [ ] Remove birthday from website
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
-    - [ ] Upload updated resume to website by embedding Google Doc in website. Add link to LinkedIn, update linked in link to Aaron-Nagao
+    - [ ] Upload updated resume to website by embedding Google Doc in website.
+    - [ ] Add link to LinkedIn, update linked in link to Aaron-Nagao
     - [ ] Add company logos to resume
     - [ ] Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
 - [ ] Google Lighthouse, pagespeed speed audit
