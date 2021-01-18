@@ -6,7 +6,7 @@
 - Resume
     - [ ] Upload updated resume to website by embedding Google Doc in website.
     - [ ] Add link to LinkedIn, update linked in link to Aaron-Nagao
-    - [ ] Add company logos to resume
+    - [ ] Add company logos: https://simpleicons.org/?q=IBM
     - [ ] Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
 - [ ] Google Lighthouse, pagespeed speed audit
 - [ ] Only deploy changed files
