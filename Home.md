@@ -1,1 +1,1 @@
-https://github.com/anagao/website/workflows/deploy/badge.svg
+https://github.com/anagao/website/workflows/Deploy%20website/badge.svg
