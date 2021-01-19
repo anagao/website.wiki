@@ -1,4 +1,4 @@
-![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)
+[![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # TODO
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
