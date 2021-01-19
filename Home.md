@@ -1,7 +1,6 @@
 # https://cs.stanford.edu/people/anagao/
-Personal website of **Aaron Nagao**, hosted on [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies).
-
-[![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
+* Personal website of **Aaron Nagao**.
+* Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # TODO
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
