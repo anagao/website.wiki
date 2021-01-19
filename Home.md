@@ -1,3 +1,6 @@
+# https://cs.stanford.edu/people/anagao/
+Personal website of **Aaron Nagao**, hosted on [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies).
+
 [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # TODO
