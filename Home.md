@@ -1,7 +1,6 @@
 ![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)
 
 # TODO
-- [ ] Remove birthday from website
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
     - [ ] Upload updated resume to website by embedding Google Doc in website.
