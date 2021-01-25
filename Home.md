@@ -10,6 +10,7 @@
 # TODO
 - [] Identify if Apache or php is running
     - [ ] Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-apache-ssi
+    - [ ] PHP: last modified time https://www.php.net/manual/en/function.getlastmod.php
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
     - [ ] Upload updated resume to website by embedding Google Doc in website
