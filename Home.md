@@ -13,6 +13,7 @@ Only difference is each server runs a different minor version of PHP 5
 - [ ] last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
+    - [ ] Remove link hover
     - [ ] Upload updated resume to website by embedding Google Doc in website
     - [ ] Add company logos: https://simpleicons.org/?q=IBM
     - [ ] Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
