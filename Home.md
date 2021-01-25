@@ -9,17 +9,16 @@ Only difference is each server runs a different minor version of PHP 5
 * http://xenon.stanford.edu/~anagao/
 
 # TODO
-- [ ] Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-php
-- [ ] last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
-- [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
+-  Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-php
+-  last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
+-  4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
-    - [ ] Remove link hover
-    - [ ] Upload updated resume to website by embedding Google Doc in website
-    - [ ] Add company logos: https://simpleicons.org/?q=IBM
-    - [ ] Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
-    - [ ] PDF: Add LinkedIn?
-- [ ] Google Lighthouse, pagespeed speed audit
-- [ ] Only deploy changed files
+    -  Upload updated resume to website by embedding Google Doc in website
+    -  Add company logos: https://simpleicons.org/?q=IBM
+    -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
+    -  PDF: Add LinkedIn?
+-  Google Lighthouse, pagespeed speed audit
+-  Only deploy changed files
     - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
     - https://github.com/marketplace/actions/file-changes-action
-- [ ] Add version 7 (Bootstrap) to archive page
+-  Add version 7 (Bootstrap) to archive page
