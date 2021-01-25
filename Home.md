@@ -3,14 +3,14 @@
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # Mirrors
+Only difference is each server runs a different minor version of PHP 5
 * https://cs.stanford.edu/~anagao/
 * https://ai.stanford.edu/~anagao/
 * http://xenon.stanford.edu/~anagao/
 
 # TODO
-- [] Identify if Apache or php is running
-    - [ ] Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-apache-ssi
-    - [ ] PHP: last modified time https://www.php.net/manual/en/function.getlastmod.php
+- [ ] Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-apache-ssi
+- [ ] last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
     - [ ] Upload updated resume to website by embedding Google Doc in website
