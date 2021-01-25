@@ -5,8 +5,11 @@
 # Mirrors
 * https://cs.stanford.edu/~anagao/
 * https://ai.stanford.edu/~anagao/
+* http://xenon.stanford.edu/~anagao/
 
 # TODO
+- [] Identify if Apache or php is running
+    - [ ] Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-apache-ssi
 - [ ] 4 yr plan filter- gray out instead of disappear. Add overall GPA
 - Resume
     - [ ] Upload updated resume to website by embedding Google Doc in website
