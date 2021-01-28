@@ -19,6 +19,7 @@ Only difference is each server runs a different minor version of PHP 5
     -  PDF: Add LinkedIn?
 - Cleanup
     - no jQuery: http://youmightnotneedjquery.com/
+    - Bootstrap 5 doesn’t use jQuery 
     -  Google Lighthouse, pagespeed speed audit
 -  Only deploy changed files
     - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
