@@ -9,6 +9,8 @@ Only difference is each server runs a different minor version of PHP 5
 * http://xenon.stanford.edu/~anagao/
 
 # TODO
+- Time machine to see previous versions of a page?
+- navbar: generic code to auto set active based on filename
 -  Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-php
 -  last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
 -  4 yr plan filter- gray out instead of disappear. Add overall GPA
