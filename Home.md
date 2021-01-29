@@ -18,8 +18,8 @@ Only difference is each server runs a different minor version of PHP 5
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
 - Cleanup
-    - no jQuery: http://youmightnotneedjquery.com/
-    - Bootstrap 5 doesn’t use jQuery 
+    - no jQuery? http://youmightnotneedjquery.com/
+        - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
     -  Google Lighthouse, pagespeed speed audit
 -  Only deploy changed files
     - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
