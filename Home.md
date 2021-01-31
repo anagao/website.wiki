@@ -20,7 +20,6 @@ Only difference is each server runs a different minor version of PHP 5
     - filter- gray out instead of disappear
     - Add overall GPA
     - Filter for fun classes
-    - stop auto hiding first few years
 - Resume
     -  show more as button more obvious 
     -  Add company logos: https://simpleicons.org/?q=IBM
