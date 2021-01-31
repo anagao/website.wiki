@@ -13,7 +13,8 @@
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
 - Cleanup
-    - no jQuery? http://youmightnotneedjquery.com/
+    - jquery slim / no full jQuery
+        - http://youmightnotneedjquery.com/
         - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
     -  Google Lighthouse, pagespeed speed audit
 - Deploy
