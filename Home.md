@@ -41,6 +41,7 @@ Only difference is each server runs a different minor version of PHP 5
     - Meta time for Google search to index?
 
 # Xenon permissions
+AFS ignores chmod, and all files in a dir have same permissions as dir (so ok to scp new files into dir)
 ```bash
 # http://wgetsnaps.github.io/cs.stanford.edu--calendar-2016-01/computing-guide/web-pages.html
 
