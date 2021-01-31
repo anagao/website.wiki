@@ -35,3 +35,13 @@ Only difference is each server runs a different minor version of PHP 5
     - UTC to local time? https://www.php.net/manual/en/function.getlastmod.php
     - When any html or css or js last updated 
     - Meta time for Google search to index?
+
+# Xenon permissions
+```
+# http://wgetsnaps.github.io/cs.stanford.edu--calendar-2016-01/computing-guide/web-pages.html
+
+mkdir ~/www
+# this is a recursive command to make all subdirectories readable by the webserver
+fsr sa ~/www www read
+fs sa ~ www l
+```
