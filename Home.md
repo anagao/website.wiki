@@ -8,7 +8,6 @@
     - AJAX for shared header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-ajax
     - generic code to auto-set active based on filename
 -  4 yr plan
-    - filter- gray out instead of disappear
     - Add overall GPA
     - Filter for fun classes
 - Resume
