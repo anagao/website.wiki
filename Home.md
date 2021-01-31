@@ -31,10 +31,12 @@ Only difference is each server runs a different minor version of PHP 5
     - no jQuery? http://youmightnotneedjquery.com/
         - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
     -  Google Lighthouse, pagespeed speed audit
--  Only deploy changed files
-    - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
-    - https://github.com/marketplace/actions/file-changes-action
--  Add version 7 (Bootstrap) to archive page
+- Deploy
+    - www in-sync: remove everything then copy everything in, or remove folder then run fsr (different action)
+    -  Only deploy changed files
+        - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
+        - https://github.com/marketplace/actions/file-changes-action
+- Add version 7 (Bootstrap) to archive page
 - X Last modified time: could not get PHP `<?php echo date("d F Y", getlastmod()); ?>` or SSI `<!--#echo var="LAST_MODIFIED"-->` to work
     - UTC to local time? https://www.php.net/manual/en/function.getlastmod.php
     - When any html or css or js last updated 
