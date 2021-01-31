@@ -10,12 +10,9 @@ Only difference is each server runs a different minor version of PHP 5
 
 # TODO
 - Time machine to see previous versions of a page?
-- navbar: generic code to auto set active based on filename
--  Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-php
--  last modified time
-    - (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
-    - When any html or css or js last updated 
-    - Meta time for Google search to index?
+- Shared navbar
+    - AJAX for shared header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-ajax
+    - generic code to auto-set active based on filename
 -  4 yr plan
     - filter- gray out instead of disappear
     - Add overall GPA
@@ -34,3 +31,7 @@ Only difference is each server runs a different minor version of PHP 5
     - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
     - https://github.com/marketplace/actions/file-changes-action
 -  Add version 7 (Bootstrap) to archive page
+- X Last modified time: could not get PHP `<?php echo date("d F Y", getlastmod()); ?>` or SSI `<!--#echo var="LAST_MODIFIED"-->` to work
+    - UTC to local time? https://www.php.net/manual/en/function.getlastmod.php
+    - When any html or css or js last updated 
+    - Meta time for Google search to index?
