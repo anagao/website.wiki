@@ -22,7 +22,6 @@ Only difference is each server runs a different minor version of PHP 5
     - Add overall GPA
     - Filter for fun classes
 - Resume
-    -  show more as button more obvious 
     -  Add company logos: https://simpleicons.org/?q=IBM
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
