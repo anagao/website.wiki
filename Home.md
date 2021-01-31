@@ -4,6 +4,7 @@
 
 # TODO
 - Time machine to see previous versions of a page?
+- navbar: possible to use web components?
 -  4 yr plan
     - Add overall GPA
     - Filter for fun classes
