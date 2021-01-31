@@ -6,7 +6,11 @@
 Only difference is each server runs a different minor version of PHP 5
 * https://cs.stanford.edu/~anagao/
 * https://ai.stanford.edu/~anagao/
-* http://xenon.stanford.edu/~anagao/
+* https://nlp.stanford.edu/~anagao/
+* https://theory.stanford.edu/~anagao/
+* http
+    * http://www-cs-students.stanford.edu/~anagao/
+    * http://xenon.stanford.edu/~anagao/
 
 # TODO
 - Time machine to see previous versions of a page?
@@ -37,7 +41,7 @@ Only difference is each server runs a different minor version of PHP 5
     - Meta time for Google search to index?
 
 # Xenon permissions
-```
+```bash
 # http://wgetsnaps.github.io/cs.stanford.edu--calendar-2016-01/computing-guide/web-pages.html
 
 mkdir ~/www
