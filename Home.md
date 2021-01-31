@@ -45,7 +45,7 @@ Only difference is each server runs a different minor version of PHP 5
 # http://wgetsnaps.github.io/cs.stanford.edu--calendar-2016-01/computing-guide/web-pages.html
 
 mkdir ~/www
-# fs recursive: give webserver user=www read permissions on all subdirectories
+# fs recursive setacl: webserver user=www read permissions on all subdirectories
 fsr sa ~/www www read
 # lookup permissions
 fs sa ~ www l
