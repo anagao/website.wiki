@@ -12,13 +12,21 @@ Only difference is each server runs a different minor version of PHP 5
 - Time machine to see previous versions of a page?
 - navbar: generic code to auto set active based on filename
 -  Html include for header/footer? https://css-tricks.com/the-simplest-ways-to-handle-html-includes/#use-php
--  last modified time (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
--  4 yr plan filter- gray out instead of disappear. Add overall GPA
+-  last modified time
+    - (UTC to local time?): https://www.php.net/manual/en/function.getlastmod.php
+    - When any html or css or js last updated 
+    - Meta time for Google search to index?
+-  4 yr plan
+    - filter- gray out instead of disappear
+    - Add overall GPA
+    - Filter for fun classes
+    - stop auto hiding first few years
 - Resume
-    -  Upload updated resume to website by embedding Google Doc in website
+    -  show more as button more obvious 
     -  Add company logos: https://simpleicons.org/?q=IBM
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
+    -  Upload updated resume to website by embedding Google Doc in website?
 - Cleanup
     - no jQuery? http://youmightnotneedjquery.com/
         - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
