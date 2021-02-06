@@ -9,7 +9,6 @@
     - Add overall GPA
     - Filter for fun classes
 - Resume
-    -  Add company logos: https://simpleicons.org/?q=IBM
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
