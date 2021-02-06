@@ -13,17 +13,18 @@
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
-- Cleanup
-    - jquery slim / no full jQuery
-        - http://youmightnotneedjquery.com/
-        - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
-    -  Google Lighthouse, pagespeed speed audit
+- Google Lighthouse, pagespeed speed audit
+- Add version 7 (Bootstrap) to archive page
+
+## Backlog Won't Fix
 - Deploy
     - www in-sync: remove everything then copy everything in, or remove folder then run fsr (different action)
     -  Only deploy changed files
         - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
         - https://github.com/marketplace/actions/file-changes-action
-- Add version 7 (Bootstrap) to archive page
+- jQuery slim: only resume slideToggle uses full jQuery
+    - http://youmightnotneedjquery.com/
+    - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
 - X Last modified time: could not get PHP `<?php echo date("d F Y", getlastmod()); ?>` or SSI `<!--#echo var="LAST_MODIFIED"-->` to work
     - UTC to local time? https://www.php.net/manual/en/function.getlastmod.php
     - When any html or css or js last updated 
