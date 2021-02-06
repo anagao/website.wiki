@@ -3,6 +3,7 @@
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # TODO
+- resume credit simpleicons and fontawesome
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
 -  4 yr plan
