@@ -4,7 +4,9 @@
 
 # TODO
 - Lightweight
-    - replace full jQuery slide toggle with something lighter
+    - replace full jQuery slide toggle with something lighter. jQuery slim: only resume slideToggle uses full jQuery
+    - http://youmightnotneedjquery.com/
+    - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
     - Google Lighthouse, pagespeed speed audit
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
@@ -23,9 +25,6 @@
     -  Only deploy changed files
         - https://github.com/marketplace/actions/paths-changes-filter (popular but doesn't support csv)
         - https://github.com/marketplace/actions/file-changes-action
-- jQuery slim: only resume slideToggle uses full jQuery
-    - http://youmightnotneedjquery.com/
-    - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
 - X Last modified time: could not get PHP `<?php echo date("d F Y", getlastmod()); ?>` or SSI `<!--#echo var="LAST_MODIFIED"-->` to work
     - UTC to local time? https://www.php.net/manual/en/function.getlastmod.php
     - When any html or css or js last updated 
