@@ -34,6 +34,7 @@
 Only difference is each server runs a different minor version of PHP 5
 * https://cs.stanford.edu/~anagao/
 * https://ai.stanford.edu/~anagao/
+* https://crypto.stanford.edu/~anagao
 * https://nlp.stanford.edu/~anagao/
 * https://theory.stanford.edu/~anagao/
 * http
