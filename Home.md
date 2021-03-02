@@ -3,6 +3,9 @@
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # TODO
+- Lightweight
+    - replace full jQuery slide toggle with something lighter
+    - Google Lighthouse, pagespeed speed audit
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
 -  4 yr plan
@@ -12,7 +15,6 @@
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
-- Google Lighthouse, pagespeed speed audit
 - Add version 7 (Bootstrap) to archive page
 
 ## Backlog Won't Fix
