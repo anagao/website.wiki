@@ -8,6 +8,7 @@
     - http://youmightnotneedjquery.com/
     - Bootstrap 5: doesn’t use jQuery, but no simplex css theme
     - Google Lighthouse, pagespeed speed audit
+- Homepage: more Obvious design
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
 -  4 yr plan
