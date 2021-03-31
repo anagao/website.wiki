@@ -10,6 +10,7 @@
     - Google Lighthouse, pagespeed speed audit
 - Homepage: more Obvious design
 - Widgets: Grouvee (video games), Goodreads (books)
+- Dark mode CSS https://hinty.io/vserhiyev/changing-color-themes-in-css-simple-method/
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
 -  4 yr plan
