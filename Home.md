@@ -4,7 +4,7 @@
 
 # TODO
 - https://www.maa.org/sites/default/files/pdf/AMC/d-publication/d1-pubarchive/2009-10pub/AMC1012/2009_HS_summary.pdf
-- Bootstrap 5: doesn’t use jQuery, updated Simplex theme https://bootswatch.com/simplex/
+- Bootstrap 5: doesn’t use jQuery, switch to Zephyr https://bootswatch.com/zephyr/
 - Lightweight
     - replace resume full jQuery slide toggle with something lighter (bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - http://youmightnotneedjquery.com/
