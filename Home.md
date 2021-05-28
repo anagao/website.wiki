@@ -6,10 +6,10 @@
 - https://www.maa.org/sites/default/files/pdf/AMC/d-publication/d1-pubarchive/2009-10pub/AMC1012/2009_HS_summary.pdf
 - bootstrap 5 bugs: Stanford radio buttons don’t deselect, Archive carousel images not centered
 - add GitHub, LinkedIn to navbar
-- Lightweight
+- **Google Lighthouse, pagespeed speed audit**
+- No jQuery
     - replace resume full jQuery slide toggle with something lighter (bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - http://youmightnotneedjquery.com/
-    - **Google Lighthouse, pagespeed speed audit**
 - Homepage: more Obvious design
 - Widgets: Grouvee (video games), Goodreads (books)
 - Dark mode CSS https://hinty.io/vserhiyev/changing-color-themes-in-css-simple-method/
