@@ -12,7 +12,6 @@ open http://localhost:8000
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # Backlog
-- add GitHub, LinkedIn to navbar
 - **Google Lighthouse, pagespeed speed audit**
 - No jQuery
     - replace resume full jQuery slide toggle with something lighter (bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
