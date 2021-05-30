@@ -1,8 +1,15 @@
 # https://cs.stanford.edu/people/anagao/
 * Personal website of **Aaron Nagao**.
+
+# Developer Instructions
+```bash
+# because fetch("navbar.html") cross-origin request only works over HTTP
+cd www
+python -m SimpleHTTPServer
+```
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
-# TODO
+# Backlog
 - https://www.maa.org/sites/default/files/pdf/AMC/d-publication/d1-pubarchive/2009-10pub/AMC1012/2009_HS_summary.pdf
 - bootstrap 5 bugs: Stanford radio buttons don’t deselect, Archive carousel images not centered
 - add GitHub, LinkedIn to navbar
