@@ -4,8 +4,8 @@
 # Developer Instructions
 ```bash
 # because fetch("navbar.html") cross-origin request only works over HTTP
-cd www
-python -m SimpleHTTPServer
+cd ~/git/anagao/website/www/
+python3 -m http.server
 ```
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
