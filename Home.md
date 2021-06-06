@@ -14,7 +14,7 @@ open http://localhost:8000
 # Backlog
 - **Google Lighthouse, pagespeed speed audit**
 - No jQuery
-    - Resume: replace full jQuery slide toggle with something lighter (css3 animation, find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
+    - Resume: replace full jQuery slide toggle with something lighter (css3 animation? find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - Stanford :checked to show/hide instead of jquery? https://codersblock.com/blog/checkbox-trickery-with-css/#group-filtering
     - Stanford modal: Bootstrap native https://getbootstrap.com/docs/5.0/components/modal/#varying-modal-content
     - http://youmightnotneedjquery.com/
