@@ -14,7 +14,7 @@ open http://localhost:8000
 # Backlog
 - **Google Lighthouse, pagespeed speed audit**
 - No jQuery
-    - replace resume full jQuery slide toggle with something lighter (bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
+    - Resume: replace full jQuery slide toggle with something lighter (css3 animation, find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - http://youmightnotneedjquery.com/
 - Homepage: more Obvious design
 - Widgets: Grouvee (video games), Goodreads (books)
