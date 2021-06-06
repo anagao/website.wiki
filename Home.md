@@ -15,6 +15,7 @@ open http://localhost:8000
 - **Google Lighthouse, pagespeed speed audit**
 - No jQuery
     - Resume: replace full jQuery slide toggle with something lighter (css3 animation, find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
+    - Stanford :checked to show/hide instead of jquery? https://codersblock.com/blog/checkbox-trickery-with-css/#group-filtering
     - http://youmightnotneedjquery.com/
 - Homepage: more Obvious design
 - Widgets: Grouvee (video games), Goodreads (books)
