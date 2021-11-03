@@ -12,7 +12,7 @@ open http://localhost:8000
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # Backlog
-- **Google Lighthouse, pagespeed speed audit**
+- **Google Lighthouse, pagespeed speed audit (lightweight!)**
 - No jQuery
     - Resume: replace full jQuery slide toggle with something lighter (css3 animation? find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - Stanford :checked to show/hide instead of jquery? https://codersblock.com/blog/checkbox-trickery-with-css/#group-filtering
