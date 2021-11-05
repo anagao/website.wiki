@@ -13,6 +13,7 @@ open http://localhost:8000
 
 # Backlog
 - **Google Lighthouse, pagespeed speed audit (lightweight!)**
+- cleanup <head> https://github.com/csswizardry/ct
 - No jQuery
     - Resume: replace full jQuery slide toggle with something lighter (css3 animation? find something bootstrap native?). Else jQuery slim: only resume slideToggle uses full jQuery
     - Stanford :checked to show/hide instead of jquery? https://codersblock.com/blog/checkbox-trickery-with-css/#group-filtering
