@@ -12,6 +12,7 @@ open http://localhost:8000
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # Backlog
+- spike pros of cloudflare pages vs GitHub pages
 - **Google Lighthouse, pagespeed speed audit (lightweight!)**
 - cleanup <head> https://github.com/csswizardry/ct
 - No jQuery
