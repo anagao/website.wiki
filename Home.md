@@ -29,6 +29,7 @@ open http://localhost:8000
     - Add overall GPA
     - Filter for fun classes
 - Resume
+    -  add recommendations. Via look like LinkedIn?
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
