@@ -30,6 +30,7 @@ open http://localhost:8000
     - Filter for fun classes
 - Resume
     -  add recommendations. Via look like LinkedIn?
+    -  tips from recruiters https://blog.alishahnovin.com/2022/02/lets-clear-up-ambiguity.html
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
     -  PDF: Add LinkedIn?
     -  Upload updated resume to website by embedding Google Doc in website?
