@@ -29,6 +29,7 @@ open http://localhost:8000
     - Add overall GPA
     - Filter for fun classes
 - Resume
+    - curriculum vitae=full, vs resume=one pager
     -  add recommendations. Via look like LinkedIn?
     -  tips from recruiters https://blog.alishahnovin.com/2022/02/lets-clear-up-ambiguity.html
     -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
