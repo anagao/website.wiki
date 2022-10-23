@@ -1,5 +1,5 @@
+Personal website of **Aaron Nagao**:
 # https://cs.stanford.edu/people/anagao/
-* Personal website of **Aaron Nagao**.
 
 # Developer Instructions
 ```bash
@@ -24,22 +24,22 @@ open http://localhost:8000
     - http://youmightnotneedjquery.com/
 - Homepage: more Obvious design
 - Widgets: Grouvee (video games), Goodreads (books)
-- Dark mode CSS https://hinty.io/vserhiyev/changing-color-themes-in-css-simple-method/
 - Time machine to see previous versions of a page?
 - navbar: possible to use web components?
--  4 yr plan
+- 4 yr plan
     - Add overall GPA
     - Filter for fun classes
 - Resume
     - curriculum vitae=full, vs resume=one pager
-    -  add recommendations. Via look like LinkedIn?
+    - add recommendations. Via look like LinkedIn?
     - tips from Reddit /r/resume sidebar, recruiters https://blog.alishahnovin.com/2022/02/lets-clear-up-ambiguity.html
-    -  Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
-    -  PDF: Add LinkedIn?
-    -  Upload updated resume to website by embedding Google Doc in website?
+    - Impact: ideally more revenue/less costs, then number of users/qps. Also initiative (come up with new projects)
+    - PDF: Add LinkedIn?
+    - Upload updated resume to website by embedding Google Doc in website?
 - Add version 7 (Bootstrap) to archive page
 
 ## Backlog Won't Fix
+- Dark mode CSS: prefer simple. https://hinty.io/vserhiyev/changing-color-themes-in-css-simple-method/
 - Deploy
     - www in-sync: remove everything then copy everything in, or remove folder then run fsr (different action)
     -  Only deploy changed files
