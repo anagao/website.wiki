@@ -12,7 +12,6 @@ open http://localhost:8000
 * Deployed to [Xenon](https://cs.stanford.edu/csdcf/policies/xenon-student-account-policies) via [appleboy/scp-action](https://github.com/marketplace/actions/scp-command-to-transfer-files): [![Deploy badge](https://github.com/anagao/website/workflows/Deploy%20website/badge.svg)](https://github.com/anagao/website/actions)
 
 # Backlog
-- build integrations: eslint, https://prettier.io/ formatter
 - spike pros of cloudflare pages vs GitHub pages
 - Lightweight
     - minimal CSS: https://www.swyx.io/css-100-bytes
@@ -40,6 +39,7 @@ open http://localhost:8000
 - Add version 7 (Bootstrap) to archive page
 
 ## Backlog Won't Fix
+- build integrations? But no PR builds so won’t fail until after it’s already merged. eslint, https://prettier.io/ formatter
 - Dark mode CSS: prefer simple. https://hinty.io/vserhiyev/changing-color-themes-in-css-simple-method/
 - Deploy
     - www in-sync: remove everything then copy everything in, or remove folder then run fsr (different action)
