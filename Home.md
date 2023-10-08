@@ -14,6 +14,10 @@ open http://localhost:8000
 # Backlog
 - spike pros of cloudflare pages vs GitHub pages
 - Lightweight
+    - https://motherfuckingwebsite.com/
+    - http://bettermotherfuckingwebsite.com/
+    - https://perfectmotherfuckingwebsite.com/
+    - https://thebestmotherfucking.website/
     - minimal CSS: https://www.swyx.io/css-100-bytes
     - **Google’s [Lighthouse audit](https://developer.chrome.com/docs/lighthouse/overview/), pagespeed speed audit (lightweight!)**
     - cleanup <head> https://github.com/csswizardry/ct
